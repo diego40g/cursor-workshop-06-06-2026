@@ -20,6 +20,8 @@ Do not add dependencies or replace the stack unless asked.
 
 ## Skills and Docs
 
+Project skills live in `.agents/skills/`. Installed versions are pinned in `skills-lock.json` at the repo root. Add or update skills with `npx skills add <source> --skill <name>`.
+
 Use relevant installed skills for framework-specific work.
 
 For Next.js-specific uncertainty, prefer the installed docs in `node_modules/next/dist/docs/`.
@@ -30,6 +32,7 @@ For Next.js-specific uncertainty, prefer the installed docs in `node_modules/nex
 - `src/components/`: reusable UI components
 - `src/lib/`: shared utilities and Supabase clients
 - `supabase/`: migrations, config, and seed data
+- `.agents/skills/`: project agent skills
 - `Taskfile.yml`: project commands
 
 ## Commands
